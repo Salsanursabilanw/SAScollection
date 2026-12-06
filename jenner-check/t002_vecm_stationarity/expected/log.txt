@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*input data*/
+5          data close;
+6          input palm lsip sgro ssms;
+7          cards;
+151        ;
+152        run;
+NOTE: DATA WORK.CLOSE
+
+NOTE: Processing inline DATALINES (143 lines)
+
+NOTE: The data set WORK.CLOSE has 100 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+153        /*stasionerity*/
+154        proc arima data=close;
+155        identify var=palm stationarity=(adf=(3));
+156        identify var=lsip stationarity=(adf=(3));
+157        identify var=sgro stationarity=(adf=(3));
+158        identify var=ssms stationarity=(adf=(3));
+159        run;
+160        /*differencing*/
+161        proc arima data=close;
+NOTE: PROC ARIMA data=WORK.CLOSE
+
+NOTE: PROC ARIMA completed. 0 model(s) estimated.
+162        identify var=palm(1) stationarity=(adf=(3));
+163        identify var=lsip(1) stationarity=(adf=(3));
+164        identify var=sgro(1) stationarity=(adf=(3));
+165        identify var=ssms(1) stationarity=(adf=(3));
+166        run;
+NOTE: PROC ARIMA data=WORK.CLOSE
+
+NOTE: PROC ARIMA completed. 0 model(s) estimated.
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel2.svg
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel3.svg
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel4.svg
