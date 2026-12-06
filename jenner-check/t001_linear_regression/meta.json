@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_linear_regression",
+  "source_file": "SAS Scripts/linear regression with 3 exogenous variables.sas",
+  "source_blob_sha": "63debcf96a799625df0441f07b3f69b24c670a6e",
+  "source_commit": "9d04548240a9d94453632de8175f77d034216db3",
+  "notes": "Correlation, scatter plots, PROC REG with VIF/DW and residual normality; the PROC MODEL step is not part of this bundle."
+}

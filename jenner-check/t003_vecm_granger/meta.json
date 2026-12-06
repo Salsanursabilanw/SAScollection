@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_vecm_granger",
+  "source_file": "SAS Scripts/VECM.sas",
+  "source_blob_sha": "7841668b551b6583bba60b923a97a148ca779c81",
+  "source_commit": "9d04548240a9d94453632de8175f77d034216db3",
+  "notes": "Data step plus the PROC VARMAX p=1 model and the 28 CAUSAL group tests from VECM.sas; input capped at 100 rows by the autoexec."
+}

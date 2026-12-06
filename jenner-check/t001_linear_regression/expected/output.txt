@@ -1,0 +1,145 @@
+Analisis Regresi Pengaruh Kehadiran, Banyaknya waktu menghafal, dan Jumlah SKS dengan Pencapaian banyaknya Hafalan Qur-an 1
+                                                                                    14:54 Sunday, December 6, 2026
+
+                                                   The CORR Procedure
+
+              4  Variables:  Banyaknya_Pencapaian Banyaknya_Kehadiran Banyaknya_waktu_menghafal Jumlah_SKS
+
+
+                                                   Simple Statistics
+
+            Variable                          N        Mean     Std Dev         Sum     Minimum     Maximum
+
+            Banyaknya_Pencapaian             30    16.68333     9.40789   500.50000     3.00000    40.00000
+            Banyaknya_Kehadiran              30    12.03333     3.73689   361.00000     3.00000    18.00000
+            Banyaknya_waktu_menghafal        30    50.00000    14.14214        1500    30.00000    75.00000
+            Jumlah_SKS                       30    21.30000     2.86657   639.00000    12.00000    24.00000
+
+
+                                       Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                Banyaknya_Pencapaian  Banyaknya_Kehadiran  Banyaknya_waktu_menghafal    Jumlah_SKS
+
+     Banyaknya_Pencapaian                    1.00000              0.72761                    0.68811      -0.92784
+                                                                   <.0001                     <.0001        <.0001
+
+     Banyaknya_Kehadiran                     0.72761              1.00000                    0.47958      -0.58361
+                                              <.0001                                          0.0073        0.0007
+
+     Banyaknya_waktu_menghafal               0.68811              0.47958                    1.00000      -0.69324
+                                              <.0001               0.0073                                   <.0001
+
+     Jumlah_SKS                             -0.92784             -0.58361                   -0.69324       1.00000
+                                              <.0001               0.0007                     <.0001
+
+Analisis Regresi Pengaruh Kehadiran, Banyaknya waktu menghafal, dan Jumlah SKS dengan Pencapaian banyaknya Hafalan Qur-an 2
+                                                                                    14:54 Sunday, December 6, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                        Dependent Variable: Banyaknya_Pencapaian                                        
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2347.33114  782.44371     92.72    <.0001
+                          Error                  26   219.41053    8.43887                    
+                          Corrected Total        29  2566.74167                               
+
+                               Root MSE             2.90497    R-Square            0.9145
+                               Dependent Mean      16.68333    Adj R-Sq            0.9047
+                               Coeff Var           17.41242
+
+                                                  Parameter Estimates                                         
+
+         Variable                         DF  Estimate  Standard Error   t Value  Pr > |t|  Variance Inflation
+         -------------------------  --------  --------  --------------  --------  --------  ------------------
+         Intercept                         1  58.05916         8.74315      6.64    <.0001                   0
+         Banyaknya_Kehadiran               1   0.69724         0.17925      3.89    0.0006             1.54187
+         Banyaknya_waktu_menghafal         1   0.03090         0.05337      0.58    0.5676             1.95736
+         Jumlah_SKS                        1  -2.40897         0.28450     -8.47    <.0001             2.28569
+
+                                   
+                                          -------------------------  --------
+                                          Durbin-Watson D               2.643
+                                          Number of Observations           30
+                                          1st Order Autocorrelation    -0.348
+
+
+Analisis Regresi Pengaruh Kehadiran, Banyaknya waktu menghafal, dan Jumlah SKS dengan Pencapaian banyaknya Hafalan Qur-an 3
+                                                                                    14:54 Sunday, December 6, 2026
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  res  (Residual)
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               -3.221E-14    Sum Observations    -9.663E-13
+                            Std Deviation      2.75061453    Variance            7.56588027
+                            Skewness           -0.6134263    Kurtosis               0.36084
+                            Uncorrected SS     219.410528    Corrected SS        219.410528
+                            Coeff Variation    -8.5393E15    Std Error Mean      0.50219121
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -0.00000     Std Deviation            2.75061
+                                 Median   -0.00932     Variance                 7.56588
+                                 Mode      2.53798     Range                   11.71163
+                                                       Interquartile Range      3.48561
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -641E-16    Pr > |t|    1.0000
+                                    Sign           M        -1    Pr >= |M|   0.8555
+                                    Signed Rank    S      11.5    Pr >= |S|   0.8176
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.968867    Pr < W       0.5087
+                              Kolmogorov-Smirnov    D     0.090555    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.039958    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.296297    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level          Quantile
+                                                ----------  -----------
+                                                100% Max     4.82200954
+                                                99%          4.82200954
+                                                95%          3.83032409
+                                                90%          3.27132848
+                                                75% Q3       2.22897706
+                                                50% Median  -0.00931612
+                                                25% Q1      -1.25662975
+                                                10%         -3.86353559
+                                                5%          -5.64279855
+                                                1%          -6.88962532
+                                                0% Min      -6.88962532
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                         -6.88963        14   2.77232        26
+                                         -5.64280        25   3.08896        10
+                                         -4.40489         8   3.45370        11
+                                         -3.32218         1   3.83032        15
+                                         -2.40342        29   4.82201         4
+
